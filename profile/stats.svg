@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Gabriel Vieira&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Commits  : 1992, Total PRs: 389, Total Issues: 371</desc>
+        <desc id="descId">Total Commits  : 1996, Total PRs: 389, Total Issues: 371</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 90.51729180937183;
+        stroke-dashoffset: 90.48813631636781;
       }
     }
   
